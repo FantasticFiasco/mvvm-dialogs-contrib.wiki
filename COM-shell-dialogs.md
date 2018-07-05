@@ -1,5 +1,3 @@
-# COM shell dialogs
-
 These dialogs are an alternative to the default WinForms framework dialogs. They are more contemporary and have a visual style that aligns well with later versions of Windows.
 
 ## Usage
